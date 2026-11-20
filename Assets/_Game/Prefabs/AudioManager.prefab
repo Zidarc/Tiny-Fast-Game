@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1519801459086893844
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4376187650959341223}
+  - component: {fileID: 3099101990456711328}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4376187650959341223
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519801459086893844}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3099101990456711328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519801459086893844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8ce307bb9781594281b1776c6d18a79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: BoneDash.Runtime::BoneDash.AudioManager
+  menuMusic: {fileID: 8300000, guid: b43625cc8a1039a469f3bc8511d53623, type: 3}
+  gameMusic: {fileID: 8300000, guid: d2273f654d34e6741b6f62eeca18e1e3, type: 3}
+  campusMusic: {fileID: 8300000, guid: 1337795464ca01a42a1e1202774894ad, type: 3}
+  musicVolume: 0.55
+  sounds:
+  - id: 0
+    clips:
+    - {fileID: 8300000, guid: 0e3da4bb34eaf7841a04e6436d9bbcce, type: 3}
+    - {fileID: 8300000, guid: f1ccae07d1a59114886bc720a4167fdd, type: 3}
+    volume: 0.7
+    pitchJitter: 0.06
+  - id: 1
+    clips:
+    - {fileID: 8300000, guid: 698bd8d997292ab449a948c85e906911, type: 3}
+    - {fileID: 8300000, guid: 864d6b4c95b563340937aa4e17b39fa5, type: 3}
+    - {fileID: 8300000, guid: 318198da18c349345a7917d5cf9d19b8, type: 3}
+    volume: 0.7
+    pitchJitter: 0.06
+  - id: 2
+    clips:
+    - {fileID: 8300000, guid: e60660a7d646f994880abae11fefb690, type: 3}
+    - {fileID: 8300000, guid: 6e32abfe8f8db77419c1e6b139856fc4, type: 3}
+    volume: 0.8
+    pitchJitter: 0.06
+  - id: 3
+    clips:
+    - {fileID: 8300000, guid: e957e942b99377242a384493121c5422, type: 3}
+    volume: 0.8
+    pitchJitter: 0.06
+  - id: 4
+    clips:
+    - {fileID: 8300000, guid: 8731ef0c4bf83f044aff357d49e40796, type: 3}
+    volume: 0.9
+    pitchJitter: 0.06
+  - id: 5
+    clips:
+    - {fileID: 8300000, guid: 70ed9e9de2ffa2a4dabd2123000c00a4, type: 3}
+    - {fileID: 8300000, guid: 6a43416a92d5c6e48b95547c82dfe9ec, type: 3}
+    volume: 0.75
+    pitchJitter: 0.06
+  - id: 6
+    clips:
+    - {fileID: 8300000, guid: 8bf3d3e0718892c44b427e6c0efe5e24, type: 3}
+    - {fileID: 8300000, guid: ce00d8014ffaa46479f35199e54f7445, type: 3}
+    - {fileID: 8300000, guid: 3782327dba1ca634b9f454ee6cbfa717, type: 3}
+    - {fileID: 8300000, guid: e729ea6b003e5e248bc663ad3e8de752, type: 3}
+    volume: 0.9
+    pitchJitter: 0.12
+  - id: 7
+    clips:
+    - {fileID: 8300000, guid: 1aca6e501c7b04e468eb0be94aa8c968, type: 3}
+    - {fileID: 8300000, guid: 53aed8a6909ff304faaf84b84163ad03, type: 3}
+    volume: 1
+    pitchJitter: 0.06
+  - id: 8
+    clips:
+    - {fileID: 8300000, guid: 59ec50913f862da4c809f6b53e9017b6, type: 3}
+    - {fileID: 8300000, guid: 209fd247949081c47ad0a3f597386698, type: 3}
+    volume: 0.35
+    pitchJitter: 0.15
+  - id: 9
+    clips:
+    - {fileID: 8300000, guid: 0b49d16214dd6ef4b9248726c1b6b981, type: 3}
+    volume: 0.6
+    pitchJitter: 0
+  - id: 10
+    clips:
+    - {fileID: 8300000, guid: 1382aa3729c5a09408c002b1f8f37b2e, type: 3}
+    volume: 0.7
+    pitchJitter: 0
+  - id: 11
+    clips:
+    - {fileID: 8300000, guid: 2c9e77b8c1c3da7499765db480fd0e30, type: 3}
+    volume: 0.9
+    pitchJitter: 0
+  - id: 12
+    clips:
+    - {fileID: 8300000, guid: d457ab2f999df214eb98866fc0514c05, type: 3}
+    volume: 0.9
+    pitchJitter: 0
+  - id: 13
+    clips:
+    - {fileID: 8300000, guid: e60660a7d646f994880abae11fefb690, type: 3}
+    - {fileID: 8300000, guid: 6e32abfe8f8db77419c1e6b139856fc4, type: 3}
+    volume: 0.85
+    pitchJitter: 0.06
+  - id: 14
+    clips:
+    - {fileID: 8300000, guid: 06c925fb1a0d57d46a2a301dba0600ff, type: 3}
+    - {fileID: 8300000, guid: 55ed0b7f9da657b4e94c732e06696d3b, type: 3}
+    volume: 0.9
+    pitchJitter: 0.03
+  - id: 15
+    clips:
+    - {fileID: 8300000, guid: 221a02b65fda6954084f08044801dae8, type: 3}
+    volume: 0.7
+    pitchJitter: 0
+  voices: 10

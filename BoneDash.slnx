@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="BoneDash.Runtime.csproj" />
+  <Project Path="BoneDash.Tests.PlayMode.csproj" />
+  <Project Path="BoneDash.Editor.csproj" />
+  <Project Path="BoneDash.Tests.EditMode.csproj" />
+</Solution>
