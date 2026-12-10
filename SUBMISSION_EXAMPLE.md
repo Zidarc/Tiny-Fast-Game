@@ -1,6 +1,6 @@
-# Submission - Bone Dash: Tiny FAST
+# Submission - Tiny FAST
 
-**Game title:** Bone Dash: Tiny FAST
+**Game title:** Tiny FAST
 **Team name:** Tafreeh
 **Members:** _<names>_
 **Theme:** **TINY WORLD** - the whole game lives on a tiny floating world: our real FAST Karachi campus
@@ -8,7 +8,7 @@
 tiny campus like a base: mine it, grow it, and defend it in the skeleton arena.
 
 ## Short explanation
-Bone Dash: Tiny FAST is a 2.5D isometric mobile game in two halves.
+Tiny FAST is a 2.5D isometric mobile game in two halves.
 
 **The tiny campus (base).** A small knight walks around a miniature FAST Karachi campus. Gold mines,
 elixir pumps and a dark elixir drill fill up over real time, even while the app is closed. Walk past them to

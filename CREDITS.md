@@ -1,4 +1,4 @@
-# Bone Dash - third-party assets and sources
+# Tiny FAST - third-party assets and sources
 
 Every asset used in the game, where it came from, and its license.
 (Practice for the rulebook requirement: "List of third-party assets and their sources".)

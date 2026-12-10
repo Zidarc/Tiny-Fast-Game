@@ -1,4 +1,4 @@
-# Bone Dash: Tiny FAST
+# Tiny FAST
 
 **🏆 Winner, Game Development – Game Jam 2026 at ACM Coders' Cup '26 (FAST NUCES Karachi)**
 
