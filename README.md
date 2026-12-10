@@ -94,6 +94,7 @@ To run the tests, use **Window → General → Test Runner**, or run `Tools/run_
 - Mufeez Hanif
 - Asfand Ahmed
 - Ali Hussain
+- Raghib Rizwan
 
 Thanks to **ACM NUCES Karachi**, **TEKNOFEST Pakistan** and the Coders' Cup organizers.
 
