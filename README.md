@@ -10,6 +10,14 @@ Built by team **Tafreeh**.
 
 **[📱 Download the APK](https://github.com/Zidarc/Tiny-Fast-Game/releases/download/v1.0/TinyFAST.apk)** · **[🎬 Watch the gameplay demo](https://github.com/Zidarc/Tiny-Fast-Game/releases/download/v1.0/demo_vid.mp4)**
 
+![Tiny FAST main menu: the FAST Karachi campus as a tiny floating island](docs/screenshots/1-main-menu.png)
+
+| Build the campus | Upgrade buildings |
+|---|---|
+| ![Knight in front of the CS building, Main Hall upgrade card](docs/screenshots/2-campus-main-hall.png) | ![Ballista defense upgrade card at the castle gate](docs/screenshots/3-campus-upgrade.png) |
+
+![Arena: dashing through skeletons, collecting gems for combos](docs/screenshots/4-arena.png)
+
 ---
 
 ## How it plays
