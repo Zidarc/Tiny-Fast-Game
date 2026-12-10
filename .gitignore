@@ -25,3 +25,7 @@ crashlytics-build.properties
 *.suo
 *.user
 .utmp/
+
+# Local media (shipped as release assets)
+docs/media/
+*.mp4

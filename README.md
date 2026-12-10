@@ -8,6 +8,8 @@ By day you build the campus. When the skeletons arrive, you fight.
 
 Built by team **Tafreeh**.
 
+**[📱 Download the APK](https://github.com/Zidarc/Tiny-Fast-Game/releases/download/v1.0/TinyFAST.apk)** · **[🎬 Watch the gameplay demo](https://github.com/Zidarc/Tiny-Fast-Game/releases/download/v1.0/demo_vid.mp4)**
+
 ---
 
 ## How it plays
@@ -49,7 +51,10 @@ The **GOAL** line at the top of the screen always tells you the next useful thin
 
 ## Download and play
 
-The Android APK is attached to the [latest release](../../releases/latest). Install it on an Android phone (allow installs from unknown sources).
+Both files are attached to the [v1.0 release](https://github.com/Zidarc/Tiny-Fast-Game/releases/tag/v1.0):
+
+- **[TinyFAST.apk](https://github.com/Zidarc/Tiny-Fast-Game/releases/download/v1.0/TinyFAST.apk)**: install it on an Android phone (allow installs from unknown sources when asked).
+- **[demo_vid.mp4](https://github.com/Zidarc/Tiny-Fast-Game/releases/download/v1.0/demo_vid.mp4)**: gameplay demo video.
 
 ## Tech stack
 
